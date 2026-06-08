@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing Table</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+    }
+
+    .pricing{
+      width:100%;
+      padding:80px 10%;
+      text-align:center;
+      background:white;
+    }
+
+    .pricing h4{
+      color:#38bdf8;
+      font-size:20px;
+      margin-bottom:10px;
+    }
+
+    .pricing h1{
+      font-size:45px;
+      margin-bottom:20px;
+      color:#111827;
+    }
+
+    .pricing p{
+      max-width:700px;
+      margin:auto;
+      color:#6b7280;
+      line-height:1.7;
+      margin-bottom:50px;
+      font-size:18px;
+    }
+
+    .pricing-container{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));
+      gap:30px;
+    }
+
+    .pricing-card{
+      background:#f9fafb;
+      padding:40px 30px;
+      border-radius:20px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.08);
+      transition:0.3s;
+      position:relative;
+    }
+
+    .pricing-card:hover{
+      transform:translateY(-8px);
+    }
+
+    .popular{
+      border:3px solid #38bdf8;
+    }
+
+    .tag{
+      position:absolute;
+      top:-15px;
+      right:20px;
+      background:#38bdf8;
+      color:white;
+      padding:8px 18px;
+      border-radius:20px;
+      font-size:14px;
+      font-weight:bold;
+    }
+
+    .pricing-card h2{
+      color:#111827;
+      margin-bottom:15px;
+    }
+
+    .price{
+      font-size:45px;
+      font-weight:bold;
+      color:#38bdf8;
+      margin-bottom:20px;
+    }
+
+    .price span{
+      font-size:18px;
+      color:#6b7280;
+    }
+
+    .features{
+      list-style:none;
+      margin-bottom:30px;
+    }
+
+    .features li{
+      margin:15px 0;
+      color:#4b5563;
+    }
+
+    .pricing-btn{
+      display:inline-block;
+      padding:14px 28px;
+      background:#38bdf8;
+      color:white;
+      text-decoration:none;
+      border-radius:8px;
+      transition:0.3s;
+      font-weight:bold;
+    }
+
+    .pricing-btn:hover{
+      background:#0ea5e9;
+    }
+
+    @media(max-width:768px){
+
+      .pricing h1{
+        font-size:35px;
+      }
+
+    }
+
+  </style>
+
+</head>
+<body>
+
+  <section class="pricing">
+
+    <h4>Pricing Plans</h4>
+
+    <h1>Choose Your Plan</h1>
+
+    <p>
+      Select the perfect package for your website and business needs.
+    </p>
+
+    <div class="pricing-container">
+
+      <div class="pricing-card">
+
+        <h2>Basic</h2>
+
+        <div class="price">
+          $19 <span>/month</span>
+        </div>
+
+        <ul class="features">
+          <li>Responsive Website</li>
+          <li>Basic UI Design</li>
+          <li>Email Support</li>
+          <li>1 Project</li>
+        </ul>
+
+        <a href="#" class="pricing-btn">Get Started</a>
+
+      </div>
+
+      <div class="pricing-card popular">
+
+        <div class="tag">Popular</div>
+
+        <h2>Standard</h2>
+
+        <div class="price">
+          $49 <span>/month</span>
+        </div>
+
+        <ul class="features">
+          <li>Modern Responsive Design</li>
+          <li>Premium UI/UX</li>
+          <li>Priority Support</li>
+          <li>5 Projects</li>
+        </ul>
+
+        <a href="#" class="pricing-btn">Get Started</a>
+
+      </div>
+
+      <div class="pricing-card">
+
+        <h2>Premium</h2>
+
+        <div class="price">
+          $99 <span>/month</span>
+        </div>
+
+        <ul class="features">
+          <li>Advanced Web Design</li>
+          <li>Custom UI/UX</li>
+          <li>24/7 Support</li>
+          <li>Unlimited Projects</li>
+        </ul>
+
+        <a href="#" class="pricing-btn">Get Started</a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+</html>
